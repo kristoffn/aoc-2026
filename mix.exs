@@ -1,4 +1,4 @@
-defmodule Aoc2026.MixProject do
+defmodule AOC2026.MixProject do
   use Mix.Project
 
   def project do
