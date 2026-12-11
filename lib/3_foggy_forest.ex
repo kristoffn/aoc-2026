@@ -1,4 +1,6 @@
 defmodule AOC2026.FoggyForest do
+  @moduledoc false
+
   def solve() do
     grid = read_input()
 

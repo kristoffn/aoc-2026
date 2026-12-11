@@ -1,4 +1,6 @@
 defmodule AOC2026.FulminatingFarmland do
+  @moduledoc false
+
   def solve() do
     instructions = read_input()
 

@@ -1,4 +1,6 @@
 defmodule AOC2026.PerilousPier do
+  @moduledoc false
+
   def solve() do
     barcodes = read_input()
 

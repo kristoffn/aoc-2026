@@ -1,4 +1,6 @@
 defmodule AOC2026.RhytmicFactory do
+  @moduledoc false
+
   def solve() do
     buttons = read_input() |> parse_buttons()
 

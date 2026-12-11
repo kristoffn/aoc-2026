@@ -1,4 +1,6 @@
 defmodule AOC2026.PeacefulParlor do
+  @moduledoc false
+
   @dirs [:n, :e, :s, :w]
 
   @shapes %{

@@ -1,4 +1,6 @@
 defmodule AOC2026.WordPass do
+  @moduledoc false
+
   @offset 100_000_000_000_000
 
   def solve() do
@@ -12,8 +14,7 @@ defmodule AOC2026.WordPass do
     seed_len = String.length(seed)
 
     (start - 1)..(start - 2 + length)
-    |> Enum.map(&letter_at(&1, seed, seed_len))
-    |> Enum.join()
+    |> Enum.map_join(&letter_at(&1, seed, seed_len))
   end
 
   defp len_after(seed_len, n), do: seed_len + div(n * (n + 1), 2)

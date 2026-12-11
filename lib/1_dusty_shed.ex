@@ -1,4 +1,6 @@
 defmodule AOC2026.DustyShed do
+  @moduledoc false
+
   def solve() do
     product_list = read_input()
 

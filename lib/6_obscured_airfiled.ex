@@ -1,4 +1,6 @@
 defmodule AOC2026.ObscuredAirfield do
+  @moduledoc false
+
   @anchors %{
     1 => {47, 30},
     2 => {29, 59},

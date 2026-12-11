@@ -1,4 +1,6 @@
 defmodule AOC2026.LavaFlows do
+  @moduledoc false
+
   def solve() do
     constraints = read_input() |> parse_constraints()
 
